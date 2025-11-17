@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>محافظة الحرجة — منطقة عسير</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body dir="rtl" class="theme">
+  <header class="hero">
+    <div class="hero-inner">
+      <h1 class="title">محافظة <span>الحرجة</span></h1>
+      <p class="subtitle">عسير — مدينة الجبال والطقس المعتدل</p>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-label">عدد السكان</div>
+          <div id="population" class="stat-number">0</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">الارتفاع</div>
+          <div class="stat-number">~2300 م</div>
+        </div>
+      </div>
+    </div>
+    <div class="wave"></div>
+  </header>
+
+  <main class="container">
+    <section class="about card">
+      <h2>نبذة عن الحرجة</h2>
+      <p>
+        الحرجة مدينة ومحافظة في منطقة عسير جنوب غربي المملكة. تقع بين سلسلة من
+        الجبال وعلى ارتفاع وسطي يقارب 2300 متر مما يمنحها مناخاً معتدلاً وصيفاً
+        مناسباً للسياحة والاصطياف. تتوسطها طرق ربط رئيسية بين محافظات عسير. 
+      </p>
+      <ul class="mini">
+        <li>مراكز تابعة: الفيض، الغول، الأعضاء، الرفغة.</li>
+        <li>الطبيعة: جبال، أودية ومواقع تراثية وسوق تاريخي.</li>
+      </ul>
+    </section>
+
+    <section class="tribes card">
+      <h2>القبائل الساكنة</h2>
+      <p>تسكن الحرجة عائلات وقبائل من قحطان وبالأخص قبائل الشرف والقبائل المرتبطة بها.</p>
+
+      <div class="tribe-grid" id="tribeGrid">
+        <!-- بطاقات القبائل تُحقن ديناميكياً -->
+      </div>
+    </section>
+
+    <section class="gallery card">
+      <h2>معرض صور التراث</h2>
+      <div class="slider" id="slider">
+        <div class="slides">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/..." alt="الحرجة - مبنى تراثي" />
+          <img src="https://www.spa.gov.sa/.../harjah_tower.jpg" alt="برج تراثي" />
+          <img src="https://example.com/harjah_old_market.jpg" alt="السوق التاريخي" />
+        </div>
+        <button class="slide-btn prev" data-dir="-1" aria-label="السابق">‹</button>
+        <button class="slide-btn next" data-dir="1" aria-label="التالي">›</button>
+      </div>
+    </section>
+
+    <section class="map card">
+      <h2>معلومات سريعة ومراكز</h2>
+      <div class="map-row">
+        <div>
+          <strong>المراكز التابعة:</strong>
+          <ul>
+            <li>الفيض</li>
+            <li>الغول</li>
+            <li>الأعضاء</li>
+            <li>الرفغة</li>
+          </ul>
+        </div>
+        <div>
+          <strong>معلومة سريعة:</strong>
+          <p>الحرجة مشهورة بعمارتها التراثية وسوقها القديم الذي كان ملتقى القوافل.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>المصدر: إحصاءات ووصف جغرافي ومقالات محلية. للمزيد راجع الروابط المرفقة في وصف الصفحة.</p>
+    <small>تصميم محمد مداوي قمشع السلماني الحرقي ❤️ — تصميم تفاعلي تعليمي</small>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

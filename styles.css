@@ -1,0 +1,69 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#ffb86b;
+  --muted:#9aa6b2;
+  --glass: rgba(255,255,255,0.03);
+  --radius:18px;
+  --gap:18px;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+/* Reset */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:
+  radial-gradient(1200px 400px at 10% 10%, rgba(255,200,120,0.03), transparent 10%),
+  linear-gradient(180deg, #061221 0%, #071225 60%);
+  color:#e6eef6; -webkit-font-smoothing:antialiased; padding-bottom:60px;}
+
+.container{max-width:1100px;margin: -70px auto 40px;padding: 24px;}
+
+/* Header / hero */
+.hero{position:relative;padding:64px 20px 48px;border-bottom-left-radius:40px;border-bottom-right-radius:40px;overflow:hidden;background:
+  linear-gradient(135deg, rgba(20,40,80,0.6), rgba(5,10,25,0.7));box-shadow: 0 10px 40px rgba(2,6,12,0.6);}
+.hero-inner{max-width:1100px;margin:0 auto;text-align:right}
+.title{font-size:40px;letter-spacing:1px;margin-bottom:6px}
+.title span{color:var(--accent);font-weight:700}
+.subtitle{color:var(--muted);margin-bottom:18px}
+
+.hero-stats{display:flex;gap:18px;align-items:center}
+.stat{background:var(--glass);padding:12px 16px;border-radius:12px;min-width:120px}
+.stat-label{font-size:12px;color:var(--muted)}
+.stat-number{font-size:22px;font-weight:700;color:var(--accent)}
+
+/* wave */
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:80px;background:
+  radial-gradient(circle at 10% 20%, rgba(255,255,255,0.02), transparent 12%);transform:skewY(-2deg)}
+
+/* cards */
+.card{background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:var(--radius);box-shadow: 0 8px 30px rgba(2,6,12,0.6);margin-bottom:18px}
+.about p, .tribes p{line-height:1.8;color:#d6e3f0}
+
+/* tribe grid */
+.tribe-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:12px}
+.tribe-card{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));padding:12px;border-radius:12px;cursor:pointer;transition:transform .28s ease, box-shadow .28s ease;overflow:hidden}
+.tribe-card:hover{transform:translateY(-8px);box-shadow:0 18px 30px rgba(0,0,0,0.5)}
+.tribe-name{font-weight:700;margin-bottom:6px}
+.tribe-desc{font-size:13px;color:var(--muted);height:48px;overflow:hidden;}
+
+/* slider */
+.gallery .slider{position:relative;overflow:hidden;border-radius:12px}
+.slides{display:flex;transition:transform .6s cubic-bezier(.22,.9,.3,1)}
+.slides img{width:100%;height:300px;object-fit:cover;flex-shrink:0}
+.slide-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.35);border:0;color:#fff;padding:10px 14px;border-radius:8px;cursor:pointer}
+.prev{left:12px} .next{right:12px}
+
+/* map */
+.map-row{display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap}
+.map-row ul{list-style:disc;margin-right:18px;color:var(--muted)}
+
+/* footer */
+.footer{text-align:center;color:var(--muted);margin-top:20px;padding:14px 10px}
+
+/* responsive */
+@media (max-width:720px){
+  .hero{padding:36px 12px}
+  .title{font-size:28px}
+  .slides img{height:200px}
+}
